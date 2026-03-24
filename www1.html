@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Планировщик задач - Все функции</title>
+    <link rel="stylesheet" href="www2.css">
+</head>
+<body class="light">
+    <div class="container">
+        <div class="header">
+            <h1>📋 Планировщик задач</h1>
+            <button class="theme-btn" id="themeToggle">🌙 Тёмная тема</button>
+        </div>
+
+
+        <div class="add-form">
+            <div class="form-group">
+                <input type="text" id="taskInput" placeholder="Что нужно сделать?">
+                <select id="prioritySelect">
+                    <option value="high">🔴 Высокий приоритет</option>
+                    <option value="medium">🟡 Средний приоритет</option>
+                    <option value="low">🟢 Низкий приоритет</option>
+                </select>
+                <select id="categorySelect">
+                    <option value="work">Работа</option>
+                    <option value="study">Учеба</option>
+                    <option value="personal">Личное</option>
+                    <option value="home">Дом</option>
+                </select>
+                <input type="date" id="dateInput">
+                <button class="add-btn" id="addTaskBtn">+ Добавить</button>
+            </div>
+        </div>
+
+
+        <div class="category-filters" id="categoryFilters">
+
+        </div>
+
+
+        <div class="search-box">
+            <input type="text" class="search-input" id="searchInput" placeholder="🔍 Поиск по задачам...">
+        </div>
+
+
+        <div class="sort-buttons">
+            <button class="sort-btn" data-sort="default">📅 По умолчанию</button>
+            <button class="sort-btn" data-sort="priority">⭐ По приоритету</button>
+            <button class="sort-btn" data-sort="deadline">⏰ По срокам</button>
+        </div>
+
+        <div class="tasks-list" id="tasksList"></div>
+    </div>
+
+    <script src="www3.js"></script>
+</body>
+</html>
